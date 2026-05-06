@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="BlogSystem.Database/BlogSystem.Database.csproj" />
+  <Project Path="BlogSystem.Model/BlogSystem.Model.csproj" />
+  <Project Path="BlogSystem.UI.AspNet/BlogSystem.UI.AspNet.csproj" />
+  <Project Path="BlogSystem.UI.ConsoleApp/BlogSystem.UI.ConsoleApp.csproj" Id="80824ff3-dc62-4a17-a787-c8dc50f24d05" />
+</Solution>
